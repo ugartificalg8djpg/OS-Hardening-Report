@@ -1,8 +1,8 @@
 <div align="center">
 
-# OS Hardening: Security Incident Report
+# Compromised Admin Account & Slow PCs
 
-**A network security investigation into a brute force attack and malware redirect, analysed with tcpdump as part of the Google Cybersecurity Professional Certificate**
+**Tracing customer reports of slow computers back to a default admin password and a fake browser update, using tcpdump, as part of the Google Cybersecurity Professional Certificate**
 
 ![tcpdump](https://img.shields.io/badge/tcpdump-Traffic_Analysis-1E90FF?style=for-the-badge&logo=gnubash&logoColor=white)
 ![HTTP](https://img.shields.io/badge/Protocol-HTTP_Port_80-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -76,6 +76,12 @@ The attack succeeded because the admin password was never changed from the defau
 | **Strong password policy** | Longer passwords with special characters, numbers, and capitals; mandatory change from defaults |
 | **Multi-factor authentication (MFA)** | A guessed password alone is no longer enough to gain access |
 | **Login attempt controls** | Account lockouts and rate limiting stop repeated password guessing at the source |
+
+---
+
+## How This Relates to IT Support
+
+It starts with users saying their PC is slow and ends with a root cause: a default password nobody had changed. It covers listening to what users report, reproducing the fault safely and recommending practical account fixes.
 
 ---
 
